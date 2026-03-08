@@ -1,0 +1,24 @@
+﻿  Bus.cpp
+C:\Users\User\OneDrive\Desktop\ООП\1.5\1.5\Bus.cpp(31,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  Car.cpp
+C:\Users\User\OneDrive\Desktop\ООП\1.5\1.5\Car.cpp(25,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  UnitTest1.cpp
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(6,1): error C2001: newline in constant
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(6,1): error C2059: syntax error: 'string'
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(20,13): error C2653: 'Assert': is not a class or namespace name
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(20,21): error C3861: 'AreEqual': identifier not found
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(30,13): error C2653: 'Assert': is not a class or namespace name
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\User\OneDrive\Desktop\ООП\1.5\UnitTest1\UnitTest1.cpp(30,21): error C3861: 'AreEqual': identifier not found
+  (compiling source file '/UnitTest1.cpp')
+  
+  Generating Code...
